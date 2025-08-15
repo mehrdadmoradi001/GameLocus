@@ -74,4 +74,4 @@ This project is under active development. Core features are being implemented.
 
 ---
 
-## 📂 Folder Structure
+## 📂 Folder Structure 
